@@ -159,4 +159,16 @@
     display: none !important;
   }
 }
-@layer utilities;
+@layer utilities {
+  .hidden {
+    display: none;
+  }
+  @media (width >= 48rem) {
+    .md\:flex {
+      display: flex;
+    }
+    .md\:hidden {
+      display: none;
+    }
+  }
+}
