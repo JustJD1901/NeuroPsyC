@@ -1,11 +1,223 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Inicio | NeuroPsyC</title>
+    <link rel="stylesheet" href="./assets/css/tailwind.css">
+    <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
+
 <body>
-    
+    <header>
+        <img src="" alt="NeuroPsyC">
+        <a href="./index.html#home">NeuroPsyC</a>
+
+        <nav aria-label="Menú principal">
+            <details class="md:hidden">
+                <summary>Menú</summary>
+
+                <ul>
+                    <li>
+                        <details>
+                            <summary>Inicio</summary>
+
+                            <ul>
+                                <li><a href="./index.html#home" aria-current="page">Inicio</a></li>
+                                <li><a href="#intro">Introducción</a></li>
+                                <li><a href="#mision-vision">Misión - Visión</a></li>
+                                <li><a href="#areas">Áreas de trabajo</a></li>
+                                <li><a href="#values">Valores</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li><a href="./sobre-mi.html">Sobre mí</a></li>
+                    <li><a href="./areas/psicologia.html">Psicología</a></li>
+                    <li><a href="./areas/neuropsicologia.html">Neuropsicología</a></li>
+                    <li><a href="./areas/ciencias-juridicas.html">Ciencias Jurídicas</a></li>
+                </ul>
+            </details>
+
+            <ul class="desktop-menu hidden md:flex">
+                <li>
+                    <details>
+                        <summary>Inicio</summary>
+
+                        <ul>
+                            <li><a href="./index.html#home" aria-current="page">Inicio</a></li>
+                            <li><a href="#intro">Introducción</a></li>
+                            <li><a href="#mision-vision">Misión - Visión</a></li>
+                            <li><a href="#areas">Áreas de trabajo</a></li>
+                            <li><a href="#values">Valores</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a href="./sobre-mi.html">Sobre mí</a></li>
+                <li><a href="./areas/psicologia.html">Psicología</a></li>
+                <li><a href="./areas/neuropsicologia.html">Neuropsicología</a></li>
+                <li><a href="./areas/ciencias-juridicas.html">Ciencias Jurídicas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section id="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">
+                NeuroPsyC
+                <span>Psicología, neuropsicología y ciencias jurídicas</span>
+            </h1>
+            <div>
+                <article>
+                    <div>
+                        <p>UNA MIRADA INTERDISCIPLINARIA</p>
+                        <h2>La mente, el cerebro y la justicia.</h2>
+                        <p>Un espacio donde la psicología, la neuropsicología y las ciencias jurídicas se encuentran
+                            para comprender, orientar y acompañar.</p>
+                        <a href="#areas">Explorar áreas</a>
+                        <span>NEUROPSYC / 01</span>
+                    </div>
+                </article>
+                <article>
+                    <div>
+                        <p>PSICOLOGÍA Y NEUROPSICOLOGÍA</p>
+                        <h2>Comprender la mente</h2>
+                        <p>Explora la relación entre la conducta, las emociones y los procesos cognitivos desde una
+                            mirada humana.</p>
+                        <a href="#areas">Explorar áreas</a>
+                        <span>NEUROPSYC / 02</span>
+                    </div>
+
+                </article>
+                <article>
+                    <div>
+                        <p>CIENCIAS JURÍDICAS</p>
+                        <h2>Conocimiento y justicia.</h2>
+                        <p>Una aproximación a los puntos de encuentro entre el derecho, la psicología y la comprensión
+                            del comportamiento.</p>
+                        <a href="#areas">Explorar áreas</a>
+                        <span>NEUROPSYC / 03</span>
+                    </div>
+
+                </article>
+            </div>
+            <div>
+                <div>
+                    <button type="button" aria-label="Navegar a la primer diapositiva">1</button>
+                    <button type="button" aria-label="Navegar a la segunda diapositiva">2</button>
+                    <button type="button" aria-label="Navegar a la tercer diapositiva">3</button>
+                </div>
+                <div>
+                    <button id="btn-prev" type="button" aria-label="Diapositiva anterior">anterior</button>
+                    <button id="btn-next" type="button" aria-label="Diapositiva siguiente">siguiente</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="intro" aria-labelledby="intro-title">
+            <p>¿Quién Soy?</p>
+            <h2 id="intro-title">Juan Carlos Ortiz Valencia</h2>
+            <p>Impulsor de NeuroPsic, una propuesta de divulgación que conecta la psicología, la neuropsicología y las
+                ciencias jurídicas.</p>
+            <a href="./sobre-mi.html">Conoce más sobre mí</a>
+        </section>
+
+        <section id="mision-vision" aria-label="Misión y Visión">
+            <article>
+                <h2>Misión</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At perspiciatis officia impedit, aperiam,
+                    nisi ullam reprehenderit porro aut, aspernatur inventore repudiandae? Sapiente aliquid quis magnam
+                    dicta provident voluptatum veritatis placeat?</p>
+            </article>
+            <article>
+                <h2>Visión</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima esse odio rerum illum voluptatum
+                    labore distinctio magni eaque quia, quidem, dolore perferendis commodi. Repellat eligendi magni
+                    consequuntur quaerat tempora soluta?</p>
+            </article>
+        </section>
+
+        <section id="areas" aria-labelledby="areas-title">
+            <div>
+                <h2 id="areas-title">Áreas de trabajo</h2>
+                <p>Conoce los campos que integran la propuesta de NeuroPsyC.</p>
+            </div>
+            <div>
+                <article>
+                    <img src="" alt="" aria-hidden="true">
+                    <h3>Psicología</h3>
+                    <p>Emociones, conducta, bienestar y procesos de acompañamiento psicológico.</p>
+                    <a href="./areas/psicologia.html" aria-label="Ver enfoque de psicología">Ver enfoque</a>
+                </article>
+                <article>
+                    <img src="" alt="" aria-hidden="true">
+                    <h3>Neuropsicología</h3>
+                    <p>Relación cerebro-conducta, memoria, atención y funciones cognitivas.</p>
+                    <a href="./areas/neuropsicologia.html" aria-label="Ver enfoque de neuropsicología">Ver enfoque</a>
+                </article>
+                <article>
+                    <img src="" alt="" aria-hidden="true">
+                    <h3>Ciencias jurídicas</h3>
+                    <p>Fundamentos del derecho y su encuentro con la psicología y la justicia.</p>
+                    <a href="./areas/ciencias-juridicas.html" aria-label="Ver enfoque de ciencias jurídicas">Ver
+                        enfoque</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="values" aria-labelledby="values-title">
+            <h2 id="values-title">Valores de trabajo</h2>
+            <ul>
+                <li>
+                    <h3>Ética</h3>
+                    <p>Actúo con honestidad y responsabilidad en cada contenido que comparto.</p>
+                </li>
+                <li>
+                    <h3>Empatía</h3>
+                    <p>Escuchamos y explicamos pensando siempre en las personas.</p>
+                </li>
+                <li>
+                    <h3>Rigor</h3>
+                    <p>Partimos del conocimiento científico y jurídico, contrastado y actualizado.</p>
+                </li>
+                <li>
+                    <h3>Respeto</h3>
+                    <p>Valoramos la dignidad, la diversidad y los derechos de cada persona.</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-marca">
+            <a href="index.html">
+                <img src="" alt="NeuroPsyC">
+            </a>
+            <p>Psicología, neuropsicología y ciencias jurídicas.</p>
+        </div>
+
+        <nav aria-label="Enlaces del pie de página">
+            <h2>Explora</h2>
+            <ul>
+                <li><a href="./index.html#home" aria-current="page">Inicio</a></li>
+                <li><a href="./sobre-mi.html">Sobre mí</a></li>
+                <li><a href="areas/psicologia.html">Psicología</a></li>
+                <li><a href="areas/neuropsicologia.html">Neuropsicología</a></li>
+                <li><a href="areas/ciencias-juridicas.html">Ciencias jurídicas</a></li>
+            </ul>
+        </nav>
+
+        <div class="footer-redes">
+            <h2>Síguenos</h2>
+            <ul>
+                <li><a href="" target="_blank" aria-label="Instagram (Se abre en una nueva pestaña)">Instagram</a></li>
+                <li><a href="" target="_blank" aria-label="Youtube (Se abre en una nueva pestaña)">Youtube</a></li>
+                <li><a href="" target="_blank" aria-label="Facebook (Se abre en una nueva pestaña)">Facebook</a></li>
+            </ul>
+        </div>
+
+        <p>© 2026 NeuroPsyC. Todos los derechos reservados.</p>
+    </footer>
 </body>
+
 </html>
